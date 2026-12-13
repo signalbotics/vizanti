@@ -1,0 +1,126 @@
+Package: ros-lyrical-vizanti-cpp
+Architecture: amd64
+Version: 0.0.1-0resolute
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 749
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 14), ros-lyrical-rclcpp, ros-lyrical-std-msgs, ros-lyrical-tf2-msgs
+Filename: pool/main/resolute/ros-lyrical-vizanti-cpp_0.0.1-0resolute_amd64.deb
+Size: 144142
+MD5sum: 410418bcd213a5374f8aa3be3608a28e
+SHA1: 123bc0509dc8925d54a658ff0ab269baea5c728c
+SHA256: bdb20e7688d657050f27cc89e8519370723d55c95c353c34dc90f84fe3cce36d
+SHA512: 44312dbbdaee6cec53daa41c6392df4f32191075b843116259310b0086e13c385b54c2db9e012cfdf82a29e1de0c63fbf5efe44a0969642de394a22798f4e7b2
+Homepage: https://github.com/MoffKalast/vizanti/tree/ros2
+Description: An ament built package for any cpp nodes.
+
+Package: ros-lyrical-vizanti-demos
+Architecture: amd64
+Version: 0.0.3-0resolute
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 443
+Depends: python3-numpy, ros-lyrical-geometry-msgs, ros-lyrical-nav-msgs, ros-lyrical-nav2-msgs, ros-lyrical-rclcpp, ros-lyrical-rclpy, ros-lyrical-std-msgs, ros-lyrical-std-srvs, ros-lyrical-tf2-ros, ros-lyrical-visualization-msgs, ros-lyrical-vizanti-msgs, ros-lyrical-vizanti-server
+Filename: pool/main/resolute/ros-lyrical-vizanti-demos_0.0.3-0resolute_amd64.deb
+Size: 317682
+MD5sum: 63f440f12a559e630a7395456ebd2a09
+SHA1: 9575501e15178b08ec64441c451693774e5773c2
+SHA256: e38940ba3da724fe443483e8190afb887489675c3e74ec0344e06fc20e81c6ec
+SHA512: 0623eb8f6750db49f1455e99a5fdf2f14d182b1de66bfd999c4d56543c632bd1cc8a90179f4aeb0342b6c0610c245e8d9415d47514a07e40a2d46bc3d6eb5ee1
+Homepage: https://github.com/MoffKalast/vizanti/tree/ros2
+Description: Demonstration package for Vizanti
+
+Package: ros-lyrical-vizanti-moveit
+Architecture: amd64
+Version: 0.3.2-0resolute
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 134
+Depends: ros-lyrical-moveit-msgs, ros-lyrical-vizanti-server
+Filename: pool/main/resolute/ros-lyrical-vizanti-moveit_0.3.2-0resolute_amd64.deb
+Size: 27184
+MD5sum: 267c8f341173e484cf2bc01941ee601f
+SHA1: 66e2f854e52fb5333e2bb01c46bdb16d133ee4a2
+SHA256: 0c6d2b7cb9257fe77d13237d1f0dd2b5915aac5a11cbfe9afccc355438c4865b
+SHA512: c4bcd9d0418d552378d94ae8bcfec20f304d9b5d0d9ee7bf46cce4ff11120c9fc6b3ae0c3dd738aa5fe5bfa177da4e4560dd5311ae7a20ea88501fedbd978df9
+Homepage: https://github.com/signalbotics/vizanti
+Description: MoveIt plugins for Vizanti, ported from moveit_ros_visualization: the RobotState, Trajectory, PlanningScene and MotionPlanning displays.
+
+Package: ros-lyrical-vizanti-msgs
+Architecture: amd64
+Version: 0.1.0-0resolute
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 4200
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libpython3.14 (>= 3.14.1), libstdc++6 (>= 13), ros-lyrical-fastcdr, ros-lyrical-geometry-msgs, ros-lyrical-nav-msgs, ros-lyrical-rosidl-default-runtime, ros-lyrical-std-msgs, ros-lyrical-std-srvs
+Filename: pool/main/resolute/ros-lyrical-vizanti-msgs_0.1.0-0resolute_amd64.deb
+Size: 294034
+MD5sum: 9977ab7720e346b1ad7eed0addd5fb8c
+SHA1: 128a449992a2668b6c59c0671d71c4ba81ffe004
+SHA256: bea8fb3d79a84c8d15fe469e32c92e80b54ef086d2bcffe4cd27b790fdf5007e
+SHA512: e62e85c5de426e753819f5c2f349664a7e04c6e664b0e27b8e1173b0740727f92d66ee53d64eac87826d0c399b5e9b6643238f2f9504c2d555d6efdb78fc6f4e
+Homepage: https://github.com/MoffKalast/vizanti/tree/ros2
+Description: Interfaces for Vizanti.
+
+Package: ros-lyrical-vizanti-nav2
+Architecture: amd64
+Version: 0.3.2-0resolute
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 169
+Depends: ros-lyrical-nav2-msgs, ros-lyrical-vizanti-server
+Filename: pool/main/resolute/ros-lyrical-vizanti-nav2_0.3.2-0resolute_amd64.deb
+Size: 33914
+MD5sum: 93c81a7e617e8236506987816d1ed03c
+SHA1: 6a5460b943d1a4fc861e8eb9570f9801594e5a26
+SHA256: a17a50f81ad36573a9f3b6b05735345c6aaccd80a7b82e70579e969c5be4ab89
+SHA512: d30888dcf00ab24af1f9bc316b35e309a90126498f02eab349fe9c8b129fefbd6f19dcc1b868bd7f54e80e3c73c32df2549c921d1862f6f808ede8e0b5d5516a
+Homepage: https://github.com/signalbotics/vizanti
+Description: Nav2 plugins for Vizanti, ported from nav2_rviz_plugins: every class it has (Navigation 2, Goal tool, Selector, Docking, Costmap Cost, ParticleCloud, Route Tool).
+
+Package: ros-lyrical-vizanti-server
+Architecture: amd64
+Version: 0.3.4-0resolute
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 7757
+Depends: python3-flask, python3-waitress, ros-lyrical-geometry-msgs, ros-lyrical-rcl-interfaces, ros-lyrical-rclcpp, ros-lyrical-rclpy, ros-lyrical-ros2launch, ros-lyrical-ros2pkg, ros-lyrical-rosbridge-suite, ros-lyrical-std-msgs, ros-lyrical-std-srvs, ros-lyrical-tf2-msgs, ros-lyrical-vizanti-cpp, ros-lyrical-vizanti-msgs
+Filename: pool/main/resolute/ros-lyrical-vizanti-server_0.3.4-0resolute_amd64.deb
+Size: 4668382
+MD5sum: 79a7b82b98f6083803dcd62b1bbbbf70
+SHA1: ef050ea449804837601d21d91a101f8a7d1fd2ec
+SHA256: 49dc7eb76ce3953a727624951367fc7e72ed54e4a7cc49678a25b6c553e48ba8
+SHA512: d7aecd64f4c1d72d2fb7be86471844e680e1d4f8e9f23967fa9f36a2c366fc9e0f4f3554ddfecf5e713f7468965c4a41aa6ae5314cdfe837f502cabd7b7c7b7a
+Homepage: https://github.com/MoffKalast/vizanti/tree/ros2
+Description: A mission planner and visualizer for controlling outdoor ROS robots.
+
+Package: ros-lyrical-vizanti
+Architecture: amd64
+Version: 0.3.0-0resolute
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 47
+Depends: ros-lyrical-vizanti-msgs, ros-lyrical-vizanti-server
+Filename: pool/main/resolute/ros-lyrical-vizanti_0.3.0-0resolute_amd64.deb
+Size: 6852
+MD5sum: 4b324a407bade88d1b725539791984c1
+SHA1: 18cbb26b4c39d82a7de6cccc1a1121074b3f3d30
+SHA256: 3cf7093089b2ec08b5d8c3b74370e857135a01ec1ba49d2de67324c4148e95f3
+SHA512: d6f6d610576db179dd8007d1f75c2534bf384fd6724f3ddc93b0c6da8b4a9f484e24eba5bdc8cecbef220ee47e0ab110733197f297aaefe7a1fcee18ce624f26
+Homepage: https://github.com/MoffKalast/vizanti/tree/ros2
+Description: Web mission planner and visualizer for controlling outdoor ROS robots.
+

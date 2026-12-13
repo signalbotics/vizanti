@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: noble
+Components: main
+Date: Sun, 13 Dec 2026 17:39:20 +0000
+Description: Vizanti, a web UI for ROS 2
+Label: Vizanti
+Origin: Signalbotics
+Suite: noble
+MD5Sum:
+ 2be336386b6bd863607f8ee3ca67217c             6566 main/binary-amd64/Packages
+ 7e19ee14037fd55440461ff3ea4de401             2280 main/binary-amd64/Packages.gz
+ cf5a3a81b50f3257223df20e8f6c7369             6566 main/binary-arm64/Packages
+ b7eafc7b9ede9cc7693e042322682143             2282 main/binary-arm64/Packages.gz
+SHA1:
+ 54418889827f0e8c099ac13428bd03a7528714a9             6566 main/binary-amd64/Packages
+ a203aabca7f58d5a2534e9453c88dbae6275c656             2280 main/binary-amd64/Packages.gz
+ 9f5fcc57d69790f1b10239d475aee98784f8015f             6566 main/binary-arm64/Packages
+ ef0de186d5af6cb6cab86c3ee3ae7870cecfe819             2282 main/binary-arm64/Packages.gz
+SHA256:
+ 058708f8a921be058edd5323e5bdd214ac474ef517e2bf8ea5cc224bcaf3e6aa             6566 main/binary-amd64/Packages
+ a70992f6fd55e56bdc19dcbf654c0c8c4524406c55f53dbb712b46bf2256811f             2280 main/binary-amd64/Packages.gz
+ 9c54d72544760418fb1220a83ca4af98fa915a5e2feeec9ff26f811983569943             6566 main/binary-arm64/Packages
+ c777c72e4c21f57354a79d6c0b2aa94f955764ed05fc8f1a960525e4446ef7eb             2282 main/binary-arm64/Packages.gz
+SHA512:
+ 1ad4e4c7d1dbd9d217cd31f93f67ef95e218399f54bd487eac54123e016f3c5bb26e75901e1295380365a526c68e1c9430bc20f86a01e0581b90a03e11b837f5             6566 main/binary-amd64/Packages
+ 56737da118e349faecb7e06331db5587705d800d80e141838c3977b5c9847aa3ee1d48f023fdc7c4d3659d3ec1dbbcea89ade0b6e9d38077e23f9f1b85ce477f             2280 main/binary-amd64/Packages.gz
+ 2be6c0c21af1a9558dbf852d526a7a91b615fb33089ed974eacb7bed2052142e0031f5272ba3df99f4e45d45fd244fce907712e02dccf2bcf1c5a47f9d826033             6566 main/binary-arm64/Packages
+ 851f6991a53d60c54f3357b7db42a2a7977a888062bfb23f62fb1bb5cd74c3a21bf8f6ec53abb9e8302134f021d28fd4764b6d66c60bb52f0e7d8f4b75aab2fa             2282 main/binary-arm64/Packages.gz

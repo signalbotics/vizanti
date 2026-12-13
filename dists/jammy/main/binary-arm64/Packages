@@ -1,0 +1,126 @@
+Package: ros-humble-vizanti-cpp
+Architecture: arm64
+Version: 0.0.1-0jammy
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 452
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), ros-humble-rclcpp, ros-humble-std-msgs, ros-humble-tf2-msgs
+Filename: pool/main/jammy/ros-humble-vizanti-cpp_0.0.1-0jammy_arm64.deb
+Size: 111376
+MD5sum: 84704367665b58f3138e9f56383d0cb8
+SHA1: 82c00cd60fff982cf71dd52eee6df4728bf9265c
+SHA256: c512891844e426dbb4ad895f163fa01dc3bf8ce1bc51ec7f367358a7686cb196
+SHA512: 7dede86200bbed10ce91a6781fa04df15541a21dced389bccb42f38a6a25178b44b11ffbc6905a3d83c9f41af1df2f1d9ff2d7adbfdbfd03ec25a8528833fb94
+Homepage: https://github.com/MoffKalast/vizanti/tree/ros2
+Description: An ament built package for any cpp nodes.
+
+Package: ros-humble-vizanti-demos
+Architecture: arm64
+Version: 0.0.3-0jammy
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 438
+Depends: python3-numpy, ros-humble-geometry-msgs, ros-humble-nav-msgs, ros-humble-nav2-msgs, ros-humble-rclcpp, ros-humble-rclpy, ros-humble-std-msgs, ros-humble-std-srvs, ros-humble-tf2-ros, ros-humble-visualization-msgs, ros-humble-vizanti-msgs, ros-humble-vizanti-server
+Filename: pool/main/jammy/ros-humble-vizanti-demos_0.0.3-0jammy_arm64.deb
+Size: 318114
+MD5sum: 6870e387e3c6a9bb85e064e49f2f4cf0
+SHA1: 3ba3c4f97b37f30e5b094948368ceac5f2a15aea
+SHA256: 8497abb31665867c66a1d14689e548585048987467bf4233b5823c6efdc7ec17
+SHA512: 32a655de3292542df93594005c2e09abbd0b64fe39c0e0a24e2a716dd08e98e507a613cf03192408e570c7dd87181ddf2eecc728c02e055852c5d7aafd7727bb
+Homepage: https://github.com/MoffKalast/vizanti/tree/ros2
+Description: Demonstration package for Vizanti
+
+Package: ros-humble-vizanti-moveit
+Architecture: arm64
+Version: 0.3.2-0jammy
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 129
+Depends: ros-humble-moveit-msgs, ros-humble-vizanti-server
+Filename: pool/main/jammy/ros-humble-vizanti-moveit_0.3.2-0jammy_arm64.deb
+Size: 26432
+MD5sum: 18b28b889fb3f261964006333f5c1e1a
+SHA1: 84a05cfaa4467d1c8aa5d76addacdd35473ebf0b
+SHA256: 487435b7726554d482c8f61ab638123b7e27541def234137918aa7f9892668d9
+SHA512: 28be0466d7a237e39441966251a0cdbe0d4d31bb1129b8bf35949b56692b2a5399d08ec3d7e663a1e856f1e47662479c1a9e8d87a8e606c089f6c4761554c431
+Homepage: https://github.com/signalbotics/vizanti
+Description: MoveIt plugins for Vizanti, ported from moveit_ros_visualization: the RobotState, Trajectory, PlanningScene and MotionPlanning displays.
+
+Package: ros-humble-vizanti-msgs
+Architecture: arm64
+Version: 0.1.0-0jammy
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 2227
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.3.1), libpython3.10 (>= 3.10.0), libstdc++6 (>= 5.2), ros-humble-fastcdr, ros-humble-geometry-msgs, ros-humble-nav-msgs, ros-humble-rosidl-default-runtime, ros-humble-std-msgs, ros-humble-std-srvs
+Filename: pool/main/jammy/ros-humble-vizanti-msgs_0.1.0-0jammy_arm64.deb
+Size: 140348
+MD5sum: 567a4004ba0c69322c51091967632c01
+SHA1: deb56881daa9d5bd609359e070175ac0dac9e11a
+SHA256: db756e91d5566c8a9f3821e76cdc688ae86279231f31500e1dde1d79057e1b1d
+SHA512: e4f1fcb2769943245975ba4770d83c29cf63d80d677176ed2925a53c453c24976d85a458d7bbed31ae9e0983fc0526bd54da0cc9022333cc6127bfc5b1812fac
+Homepage: https://github.com/MoffKalast/vizanti/tree/ros2
+Description: Interfaces for Vizanti.
+
+Package: ros-humble-vizanti-nav2
+Architecture: arm64
+Version: 0.3.2-0jammy
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 166
+Depends: ros-humble-nav2-msgs, ros-humble-vizanti-server
+Filename: pool/main/jammy/ros-humble-vizanti-nav2_0.3.2-0jammy_arm64.deb
+Size: 33566
+MD5sum: 822d8386d22a8d3f3b925f34f75163d6
+SHA1: 6fba6f8045f4733395a3e255c302b89d74b6d508
+SHA256: 99b255a2407408dad82daec38535dc2f919820cd0f06c214782f7a2d89199291
+SHA512: 84c6c64c8a72be70a016d787880c9aac135119fbe204eaa4216bc65036746d1dcf2d6025810bde69a69745ecdff80d2ca2882edef0a9454b8db4e9ba3d22e920
+Homepage: https://github.com/signalbotics/vizanti
+Description: Nav2 plugins for Vizanti, ported from nav2_rviz_plugins: every class it has (Navigation 2, Goal tool, Selector, Docking, Costmap Cost, ParticleCloud, Route Tool).
+
+Package: ros-humble-vizanti-server
+Architecture: arm64
+Version: 0.3.4-0jammy
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 7754
+Depends: python3-flask, python3-waitress, ros-humble-geometry-msgs, ros-humble-rcl-interfaces, ros-humble-rclcpp, ros-humble-rclpy, ros-humble-ros2launch, ros-humble-ros2pkg, ros-humble-rosbridge-suite, ros-humble-std-msgs, ros-humble-std-srvs, ros-humble-tf2-msgs, ros-humble-vizanti-cpp, ros-humble-vizanti-msgs
+Filename: pool/main/jammy/ros-humble-vizanti-server_0.3.4-0jammy_arm64.deb
+Size: 4672814
+MD5sum: 7b9f87d994aa0c98e6a11f0228462249
+SHA1: 281803c517b6bf30331e0916d601cd9239304eb0
+SHA256: a791ea8814d0658b12b37204a946f1712312f04deb0f71bb858e29ebd9fe337c
+SHA512: 74b493750f4021f2fbd27105cf87addb8a2698062cb29a74af34aac4b4278957453a081c9259868032f9f5920dc9bdc60a4b3e0df855ea643cf95195996a40f1
+Homepage: https://github.com/MoffKalast/vizanti/tree/ros2
+Description: A mission planner and visualizer for controlling outdoor ROS robots.
+
+Package: ros-humble-vizanti
+Architecture: arm64
+Version: 0.3.0-0jammy
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 42
+Depends: ros-humble-vizanti-msgs, ros-humble-vizanti-server
+Filename: pool/main/jammy/ros-humble-vizanti_0.3.0-0jammy_arm64.deb
+Size: 5992
+MD5sum: 5e0478e73fe337ccc893ba4a854b619d
+SHA1: 45b045a33e2a7d4248b90d189c8437d54f43bbf3
+SHA256: a8f38dfc3cb856f49a3a984b2740daab1183233c1ebbf0d0e2667ef50f8f513f
+SHA512: 2d9dee1a1bcf3761ac3f271ec75deabbf358e17487e867c8240318a0ef0f7533e73f14799a191247ad293b1f0ca8de5dede476254babc0d16c66e7064b40a436
+Homepage: https://github.com/MoffKalast/vizanti/tree/ros2
+Description: Web mission planner and visualizer for controlling outdoor ROS robots.
+

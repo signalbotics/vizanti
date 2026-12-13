@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: resolute
+Components: main
+Date: Sun, 13 Dec 2026 17:39:20 +0000
+Description: Vizanti, a web UI for ROS 2
+Label: Vizanti
+Origin: Signalbotics
+Suite: resolute
+MD5Sum:
+ 8e2d842ae9ee88a40d4c313ca9f04487             6728 main/binary-amd64/Packages
+ c33dbcfa8e3caae9930d91d77d5d89e3             2279 main/binary-amd64/Packages.gz
+ 412b146fb0d51c1e35467dc80b2270e7             6728 main/binary-arm64/Packages
+ 8a7df8624e041c48f847a0f7080091dc             2285 main/binary-arm64/Packages.gz
+SHA1:
+ ca2ef07f531c86c0f2c5e020a06a9ff84c56154c             6728 main/binary-amd64/Packages
+ 10bc4ef1a6f54725dc6e1186750d282425aa6317             2279 main/binary-amd64/Packages.gz
+ 4338149911542dfc44717b167b60874ec9f84e88             6728 main/binary-arm64/Packages
+ c73e4a096862ea4c31484463b0bc9e180c7b501d             2285 main/binary-arm64/Packages.gz
+SHA256:
+ 893ae38b38f404e089dd88dbf45660636aaaab27f4eaf72eb3e1173ce7e4c3e4             6728 main/binary-amd64/Packages
+ 5fa63d5ad8488873436d7e20d5b1335d363d65c800612659e6d793e8931ac2f7             2279 main/binary-amd64/Packages.gz
+ 1f39ba0af38f6a21328db989a58d41fdfdb3fdb9f974d9e67569217cdb1ed545             6728 main/binary-arm64/Packages
+ a4d73f28ad1a9520aabd1589672cc9a71cafac746b1494d2482567ccd4dc64a0             2285 main/binary-arm64/Packages.gz
+SHA512:
+ a6efcf2d59d5a7351984710df0a2a4d85f97ff8499c90364e20bcf815f2fd4b668a34f8ccef4a595f77bb4387fdd6a5bbf4441c5ea405ee089492ec5a9150b4b             6728 main/binary-amd64/Packages
+ aa92096ee367e9c56500d5f2351406cd82975658d8ee26a0bc8229d2a5cce775688c6447e561ef43328eddd7a6dbcc79987e3923e2b112cf0706c93bded80fe4             2279 main/binary-amd64/Packages.gz
+ 499ce08b8904670a68747d0d149d418327caeb1eb416c57e463a45b4b3ba1337bb0c882b869e603ff5881a6b9b4349c0911a395318a53b8d4f7b0b9e70c134b7             6728 main/binary-arm64/Packages
+ abaf657d2020c5f11c3781320a69f66746b49046286010af45931b0866c23c1cebeeb46e257121f1bde75422f1cde12019b407a1499064b76d09daa10d637497             2285 main/binary-arm64/Packages.gz

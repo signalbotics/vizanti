@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: jammy
+Components: main
+Date: Sun, 13 Dec 2026 17:39:20 +0000
+Description: Vizanti, a web UI for ROS 2
+Label: Vizanti
+Origin: Signalbotics
+Suite: jammy
+MD5Sum:
+ 87ebd4a6cf64399f1e58244bd11826ec             6613 main/binary-amd64/Packages
+ 62914fa64675f6c8b0de08551975916c             2291 main/binary-amd64/Packages.gz
+ 29c8db31c287493a5282e25a7181e839             6614 main/binary-arm64/Packages
+ 8567e43ca3d65bd3dae3aae53064ad9e             2290 main/binary-arm64/Packages.gz
+SHA1:
+ 0f5296cc8140fb94722f31ef3955016b2e93a007             6613 main/binary-amd64/Packages
+ 2fcd3dd6a0939f8beb6f2dfc6388e9c634a0d373             2291 main/binary-amd64/Packages.gz
+ 498d90c0920141bdf4b9af9a58261eef2d390cbb             6614 main/binary-arm64/Packages
+ 134ce7384f87727d58ab77bbbcf37dadb0ec9e04             2290 main/binary-arm64/Packages.gz
+SHA256:
+ c1113877e8bcd086b456f16916da2c225da895374851529f52a746c164f2ccdd             6613 main/binary-amd64/Packages
+ cbda7dd104761bb7d10580897eca11f46f3128176e598c37badbd659e0e8bfa8             2291 main/binary-amd64/Packages.gz
+ 72a76c7a8952414bc46237a86a9ad58558c2744e7c7984765d97ace1073972c2             6614 main/binary-arm64/Packages
+ 230ae612f1b03aaca4d3ca169bf87f45afb2b609ec8099666ec70fe62391660f             2290 main/binary-arm64/Packages.gz
+SHA512:
+ 3a97cc5909274085cd96298621881bfcd137b4976a566bbde5eee179a5ec30e50c799be1a208a8fd366dcf91236a331af68997a97e0d16826ff5ad3960f7b967             6613 main/binary-amd64/Packages
+ 79a590c3bdb3fdfce6d6425202abccf38a39ef58c4ee6b07abc6e217a4701e292e96812dd87644d6c46b27f289ab87ee20fa4cb66161805e024ff3e9b97c27fc             2291 main/binary-amd64/Packages.gz
+ 2f61bcae0719fa4f44bde644c0babdba16c0f8fd5618bc2a3255063e479c88b3b851deea90e18dd9abb97f387c0ffb6b19005e26c2f26ff943d314b2512d52a7             6614 main/binary-arm64/Packages
+ 4e7dd51ebb8b024b74b0902f6c6f142ccc1d98042291f315e6b80f57b09ddee08e9f3278a5b81eda564a6ac04c0ef2695f8068eaf8388861cb3087f5d59e1c67             2290 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQ+zqQxYpEsW/7EP7YXcn8bfclN9wUCax7YSAAKCRAXcn8bfclN
+9yV4AP9t8xJKu9/7yEcuRpvoWQHDrRIuitio69So0ig9LiplMAD+PYWLyOQs5RLK
+1coiatrmyYev6GlpWkpnszTdPNcF4Q8=
+=Xya1
+-----END PGP SIGNATURE-----

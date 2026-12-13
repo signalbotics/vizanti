@@ -1,0 +1,126 @@
+Package: ros-jazzy-vizanti-cpp
+Architecture: amd64
+Version: 0.0.1-0noble
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 708
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-rclcpp, ros-jazzy-std-msgs, ros-jazzy-tf2-msgs
+Filename: pool/main/noble/ros-jazzy-vizanti-cpp_0.0.1-0noble_amd64.deb
+Size: 132856
+MD5sum: 904d0f6ae46f2956294dc3dd7e1fd195
+SHA1: 0c3fd34feac0972cc7e5cd5535faccd47676ea0e
+SHA256: eab9790769c248c37927534cafb748f9ac91369684284ce27e4b905cdc5426fc
+SHA512: 4b37f11e79d45198f28eb5bed9e96e82a597596d95b92dba5b40e1735990cab8121e23a20b3e28ef75fceb3b3d54bc6ab73c3a72b46296181dff261164c2a677
+Homepage: https://github.com/MoffKalast/vizanti/tree/ros2
+Description: An ament built package for any cpp nodes.
+
+Package: ros-jazzy-vizanti-demos
+Architecture: amd64
+Version: 0.0.3-0noble
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 438
+Depends: python3-numpy, ros-jazzy-geometry-msgs, ros-jazzy-nav-msgs, ros-jazzy-nav2-msgs, ros-jazzy-rclcpp, ros-jazzy-rclpy, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-tf2-ros, ros-jazzy-visualization-msgs, ros-jazzy-vizanti-msgs, ros-jazzy-vizanti-server
+Filename: pool/main/noble/ros-jazzy-vizanti-demos_0.0.3-0noble_amd64.deb
+Size: 316700
+MD5sum: d878475d710af0e75706fcc91278d1dc
+SHA1: 00e066dc8966a3b5767bb7dc02e0206c8a64102c
+SHA256: 002d0dc8124cca9b22ea677ca8d31721e8c30baffe7f48ad532e84c710088967
+SHA512: f592b8f5ed1b210a5e0d5960456ceee635bde4a40610be5158469baea8f6a26aa73aecf777ab5b923e0482aef5b076cfbe6d0c5ad10e3841f1b4d31ac4d2bbed
+Homepage: https://github.com/MoffKalast/vizanti/tree/ros2
+Description: Demonstration package for Vizanti
+
+Package: ros-jazzy-vizanti-moveit
+Architecture: amd64
+Version: 0.3.2-0noble
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 129
+Depends: ros-jazzy-moveit-msgs, ros-jazzy-vizanti-server
+Filename: pool/main/noble/ros-jazzy-vizanti-moveit_0.3.2-0noble_amd64.deb
+Size: 26374
+MD5sum: 50e973a035b9e3ebdd052d79f4878ea5
+SHA1: 18a38d148d0bfa6df2d8584930b738e594771084
+SHA256: 64185b5cd921c2bc399a3ec702b316ccc8283cb4dd850fe48e0993079e11b7ce
+SHA512: e5934348de40d779867e28dbab5f48cd6aac45e74ec312d2616851f64dd1b47f89907f47d375d884e00653e85eb81c18448818824c29306eff8361d79fa08d42
+Homepage: https://github.com/signalbotics/vizanti
+Description: MoveIt plugins for Vizanti, ported from moveit_ros_visualization: the RobotState, Trajectory, PlanningScene and MotionPlanning displays.
+
+Package: ros-jazzy-vizanti-msgs
+Architecture: amd64
+Version: 0.1.0-0noble
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 3981
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 11), ros-jazzy-fastcdr, ros-jazzy-geometry-msgs, ros-jazzy-nav-msgs, ros-jazzy-rosidl-default-runtime, ros-jazzy-std-msgs, ros-jazzy-std-srvs
+Filename: pool/main/noble/ros-jazzy-vizanti-msgs_0.1.0-0noble_amd64.deb
+Size: 268406
+MD5sum: 7ba1bbc3b3f145b61f4ff064173dca21
+SHA1: 2c9752b75046fa8350d9782f8a60e95b8ebd72a6
+SHA256: 54290e4e7ee02850ad8d2cb71cdb512b3f0fc83b5871f7ed7597d3d9a8338fbf
+SHA512: 49f417a2f70ca0ca1984c6dbe2db05987e82b8dffd3010e41651c3c75cc16439ab8ec709b466187ede37cad1c1eb80897ac63a84ba696bdef766a9b8f79ff55b
+Homepage: https://github.com/MoffKalast/vizanti/tree/ros2
+Description: Interfaces for Vizanti.
+
+Package: ros-jazzy-vizanti-nav2
+Architecture: amd64
+Version: 0.3.2-0noble
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 166
+Depends: ros-jazzy-nav2-msgs, ros-jazzy-vizanti-server
+Filename: pool/main/noble/ros-jazzy-vizanti-nav2_0.3.2-0noble_amd64.deb
+Size: 33530
+MD5sum: 24ebfb8b0e3792ef05454890a81cf747
+SHA1: a06ff9e26e22367e48f73f6b318aa4bf4842f97d
+SHA256: d090b55782a27fb68963bb10949f451f0e9547419435d9471b4037e8f55cdc8f
+SHA512: 4ae41ced31c0b145313b0b55e9bc4c272306119b19ded43453678a53afc9a115b453202943fb754ce8bd726fc292596c2234e37ee3b22d510dd6259bf7ec03d5
+Homepage: https://github.com/signalbotics/vizanti
+Description: Nav2 plugins for Vizanti, ported from nav2_rviz_plugins: every class it has (Navigation 2, Goal tool, Selector, Docking, Costmap Cost, ParticleCloud, Route Tool).
+
+Package: ros-jazzy-vizanti-server
+Architecture: amd64
+Version: 0.3.4-0noble
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 7754
+Depends: python3-flask, python3-waitress, ros-jazzy-geometry-msgs, ros-jazzy-rcl-interfaces, ros-jazzy-rclcpp, ros-jazzy-rclpy, ros-jazzy-ros2launch, ros-jazzy-ros2pkg, ros-jazzy-rosbridge-suite, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-tf2-msgs, ros-jazzy-vizanti-cpp, ros-jazzy-vizanti-msgs
+Filename: pool/main/noble/ros-jazzy-vizanti-server_0.3.4-0noble_amd64.deb
+Size: 4667632
+MD5sum: f4797614913590cdf4feb44b59aa31c1
+SHA1: 57365a35cbd79772ee2d937674be0e954024e82f
+SHA256: 6d55a37c700e4136c30479c8868123584a655289ae1425c9e43bd28f9042e168
+SHA512: 4730d73b107fdf1347c6b97de30bf5ce96a6b9ae8fbbe2b01e6e6b68a399b73da992696d0dac1c323778e21a719d43523f6a6221c7b114a17c55ee5b86f85a11
+Homepage: https://github.com/MoffKalast/vizanti/tree/ros2
+Description: A mission planner and visualizer for controlling outdoor ROS robots.
+
+Package: ros-jazzy-vizanti
+Architecture: amd64
+Version: 0.3.0-0noble
+Priority: optional
+Section: misc
+Maintainer: Bruk Gebregziabher <bruk@signalbotics.com>
+Original-Maintainer: Vid Rijavec (MoffKalast) <vid.rijavec@gmail.com>
+Installed-Size: 42
+Depends: ros-jazzy-vizanti-msgs, ros-jazzy-vizanti-server
+Filename: pool/main/noble/ros-jazzy-vizanti_0.3.0-0noble_amd64.deb
+Size: 5984
+MD5sum: a76e265c40b4e24f7d81c38cb65ac021
+SHA1: 7b2295b7fa23810b47025218c30a2926a80b988f
+SHA256: 42aa0ec8e3685196aea6f55690c392f309edb1ae1c5e3d8092239f899450eb1e
+SHA512: cb5f9bbbaf6dc287ca37424d44c4d156d1003c3c81a0a565e1bd49f8bb1ac09b18ac349e339720650445c2d733e293e97c23fbd0b30c21bb4c0742fd65acaf94
+Homepage: https://github.com/MoffKalast/vizanti/tree/ros2
+Description: Web mission planner and visualizer for controlling outdoor ROS robots.
+
