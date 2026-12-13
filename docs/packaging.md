@@ -107,8 +107,61 @@ Two things make it self-contained:
 
 ## Apt repository
 
+Users install the packages from apt, not by downloading .deb files. The repository is served
+from GitHub Pages on the `gh-pages` branch:
+
+```
+https://signalbotics.github.io/vizanti/
+```
+
+### Automated (CI)
+
+On every version tag, the `publish-apt-repo` job in `.github/workflows/ci.yml` downloads the
+same .deb artifacts the release job attaches, builds the apt repository with
+`build_apt_repo.py`, and pushes it to the `gh-pages` branch. The repository is additive:
+each release adds its .debs to `pool/main/<codename>/` and rebuilds the package indices, so
+older versions stay installable.
+
+The job signs the `Release` files with the same GPG key the ros2_rust apt repository uses
+("Signalbotics ROS 2 Rust apt signing key"), stored as a repository secret:
+
+| Secret | What |
+|---|---|
+| `APT_SIGNING_KEY` | The armored private key (`gpg --export-secret-keys --armor KEYID`) |
+
+The public key is exported automatically as `vizanti-archive-keyring.gpg` at the repository
+root, so users only need that one file.
+
+### One-time setup
+
+**1. Signing key.** The same key is already used by the ros2_rust apt repository. If you
+already have it (e.g. in `~/signalbotics-apt-key-backup/`), export the private key:
+
+```bash
+gpg --export-secret-keys --armor KEYID > apt-signing-key.asc
+```
+
+Or generate a new one (only if starting fresh):
+
+```bash
+gpg --quick-gen-key "Signalbotics apt signing key" ed25519 sign 3y
+```
+
+**2. Add the secret** (GitHub → Settings → Secrets and variables → Actions):
+
+| Secret | Value |
+|---|---|
+| `APT_SIGNING_KEY` | Contents of `apt-signing-key.asc` |
+
+Same secret name as the ros2_rust repository — set it in both.
+
+**3. Enable GitHub Pages:** Repository → Settings → Pages → Source: **Deploy from a branch**
+→ Branch: `gh-pages` / `/ (root)`. The first tag push creates the branch.
+
+### Manual build
+
 `packaging/build_apt_repo.py` turns built .debs into a standard apt repository that any static
-web host can serve (nginx, S3, GitHub Pages, an internal file server):
+web host can serve:
 
 ```bash
 packaging/build_apt_repo.py packaging/debs/*/ --out packaging/apt-repo --sign-key KEYID
@@ -117,29 +170,24 @@ packaging/build_apt_repo.py packaging/debs/*/ --out packaging/apt-repo --sign-ke
 - One `dists/<codename>` per Ubuntu release, taken from the .deb version (`-0noble`,
   `-0jammy`, ...), with a `binary-<arch>` index per architecture found; the .debs go to
   `pool/main/<codename>/`.
-- An existing `--out` is added to, so older versions stay installable: keep the folder (or
-  sync it down from the host first) between releases.
+- An existing `--out` is added to, so older versions stay installable.
 - `--sign-key` signs `Release` (`InRelease` and `Release.gpg`) with that gpg key and writes
-  its public part as `vizanti-archive-keyring.gpg` at the top. Without it the repository is
-  unsigned and clients must add `[trusted=yes]`, which is only acceptable on a closed network.
+  its public part as `vizanti-archive-keyring.gpg` at the top. `--sign-passphrase` (or the
+  `VIZANTI_GPG_PASSPHRASE` environment variable) provides the passphrase for keys that have
+  one; the Signalbotics key does not, so CI doesn't need it.
 - Needs `apt-utils` (apt-ftparchive) and `gnupg`.
 
-Make a signing key once (keep the private key safe; CI needs it as a secret to sign there):
+### Install on a robot
+
+The ROS 2 apt repository (packages.ros.org) must be set up too, since the packages depend on
+`ros-<distro>-*` packages:
 
 ```bash
-gpg --quick-gen-key "Signalbotics Vizanti packages <bruk@signalbotics.com>" ed25519 sign 3y
-```
-
-Publish: copy the whole `--out` folder to the host, e.g.
-`rsync -a --delete packaging/apt-repo/ host:/var/www/apt/`.
-
-On a robot (use your host's URL; the ROS apt repository must be set up too, since the
-packages depend on ros-<distro>-* packages):
-
-```bash
-sudo curl -fsSL https://HOST/apt/vizanti-archive-keyring.gpg -o /usr/share/keyrings/vizanti-archive-keyring.gpg
-echo "deb [signed-by=/usr/share/keyrings/vizanti-archive-keyring.gpg] https://HOST/apt $(. /etc/os-release; echo $VERSION_CODENAME) main" \
-    | sudo tee /etc/apt/sources.list.d/vizanti.list
+sudo curl -fsSL https://signalbotics.github.io/vizanti/vizanti-archive-keyring.gpg \
+  -o /usr/share/keyrings/vizanti-archive-keyring.gpg
+echo "deb [signed-by=/usr/share/keyrings/vizanti-archive-keyring.gpg] \
+  https://signalbotics.github.io/vizanti $(. /etc/os-release; echo $VERSION_CODENAME) main" \
+  | sudo tee /etc/apt/sources.list.d/vizanti.list
 sudo apt update && sudo apt install ros-jazzy-vizanti
 ```
 
@@ -147,10 +195,6 @@ Checked on 2026-10-07: the Humble, Jazzy (amd64 + arm64) and Lyrical packages ma
 signed repository, served over HTTP, and `apt install ros-jazzy-vizanti` in a clean
 `ros:jazzy-ros-base` container installed it with the signature verified; with a different key
 apt refused the repository (NO_PUBKEY).
-
-**Hosting is not decided yet.** The GitHub repository is public (since 2026-11-05), so the apt
-repository could be served from GitHub Pages (a `gh-pages` branch) or release assets; other
-options are an S3 / Cloudflare R2 bucket or a server on the robots' network.
 
 ## Authors and maintainers in the packages
 
@@ -187,8 +231,8 @@ building a release, or apt will see the new build as the same version as the old
 
 **Automatic (CI):** `.github/workflows/ci.yml` runs the unit tests on every push to `main` and
 on every pull request. Pushing a version tag (`v*`) also builds the packages for Humble, Jazzy
-and Lyrical on amd64 and arm64 (arm64 under QEMU, so allow a few hours) and attaches all of
-them to that tag's GitHub release, creating the release if needed:
+and Lyrical on amd64 and arm64 (arm64 under QEMU, so allow a few hours), attaches all of them
+to that tag's GitHub release, and publishes the apt repository to GitHub Pages:
 
 ```bash
 git tag -a vX.Y.Z -m "..." && git push signalbotics vX.Y.Z

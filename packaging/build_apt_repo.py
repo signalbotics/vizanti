@@ -17,6 +17,7 @@ Needs apt-ftparchive (apt-utils) and, for signing, gpg. See docs/packaging.md.
 
 import argparse
 import gzip
+import os
 import re
 import shutil
 import subprocess
@@ -86,9 +87,11 @@ def write_release(repo, codename, archs):
     (dist / "Release").write_text(release)
 
 
-def sign(repo, codename, key):
+def sign(repo, codename, key, passphrase=None):
     dist = repo / "dists" / codename
     gpg = ["gpg", "--batch", "--yes", "--local-user", key]
+    if passphrase:
+        gpg += ["--pinentry-mode", "loopback", "--passphrase", passphrase]
     subprocess.run(gpg + ["--clearsign", "-o", "InRelease", "Release"], cwd=dist, check=True)
     subprocess.run(gpg + ["--armor", "--detach-sign", "-o", "Release.gpg", "Release"], cwd=dist, check=True)
 
@@ -106,6 +109,7 @@ def main():
     parser.add_argument("debs", nargs="+", help=".deb files or folders holding them")
     parser.add_argument("--out", default="packaging/apt-repo", help="repository folder (added to if it exists)")
     parser.add_argument("--sign-key", help="gpg key id or e-mail to sign the Release files with")
+    parser.add_argument("--sign-passphrase", help="passphrase for the signing key (for CI; or set VIZANTI_GPG_PASSPHRASE)")
     args = parser.parse_args()
 
     for tool in ["apt-ftparchive", "dpkg-deb"] + (["gpg"] if args.sign_key else []):
@@ -136,7 +140,8 @@ def main():
             print(f"{codename}/{arch}: {count} packages")
         write_release(repo, codename, listed)
         if args.sign_key:
-            sign(repo, codename, args.sign_key)
+            passphrase = args.sign_passphrase or os.environ.get("VIZANTI_GPG_PASSPHRASE")
+            sign(repo, codename, args.sign_key, passphrase)
 
     if args.sign_key:
         export_key(repo, args.sign_key)

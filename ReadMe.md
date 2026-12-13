@@ -17,6 +17,28 @@ This branch is compatible with:
 
 For ROS 1 [see here](https://github.com/MoffKalast/vizanti/tree/ros1).
 
+### Install from apt
+
+The packages are published to an apt repository on GitHub Pages. Add the repository and install
+with apt:
+
+```bash
+sudo curl -fsSL https://signalbotics.github.io/vizanti/vizanti-archive-keyring.gpg \
+  -o /usr/share/keyrings/vizanti-archive-keyring.gpg
+echo "deb [signed-by=/usr/share/keyrings/vizanti-archive-keyring.gpg] \
+  https://signalbotics.github.io/vizanti $(. /etc/os-release; echo $VERSION_CODENAME) main" \
+  | sudo tee /etc/apt/sources.list.d/vizanti.list
+
+sudo apt update
+sudo apt install ros-jazzy-vizanti   # or ros-humble-vizanti, ros-lyrical-vizanti
+```
+
+The ROS 2 apt repository (packages.ros.org) must also be set up, since the packages depend on
+`ros-<distro>-*` packages. The metapackage `ros-<distro>-vizanti` pulls in the messages and
+server; individual packages are `ros-<distro>-vizanti-{server,cpp,demos,nav2,moveit}`.
+
+### Build from source
+
 As a field tool, Vizanti is designed to operate just as well without internet access, and as such the intended way is to host it on a robot, with rosbridge autoconnecting to the host IP.
 
 ```bash
@@ -30,7 +52,10 @@ colcon build
 
 ### Debian packages
 
-To build installable `ros-<distro>-vizanti-*` .deb packages instead, run `packaging/build_debs.sh` (this machine's ROS) or `packaging/build_debs_docker.sh jazzy` (any distro, in Docker); see [docs/packaging.md](docs/packaging.md).
+To build the `ros-<distro>-vizanti-*` .deb packages yourself (they are also published to the
+apt repository above), run `packaging/build_debs.sh` (this machine's ROS) or
+`packaging/build_debs_docker.sh jazzy` (any distro, in Docker); see
+[docs/packaging.md](docs/packaging.md).
 
 ### Docker
 

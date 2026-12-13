@@ -11,3 +11,6 @@ packaging/apt-repo/
 vizanti_server/test/e2e/node_modules/
 vizanti_server/test/e2e/test-results/
 vizanti_server/test/e2e/playwright-report/
+
+# superpowers skill artifacts (design docs, plans)
+docs/superpowers/
